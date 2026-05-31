@@ -1,0 +1,7 @@
+*.exe
+*.out
+*.o
+*.a
+a.exe
+a.out
+rsa.exe
