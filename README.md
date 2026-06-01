@@ -4,7 +4,7 @@ I have implemented RSA encryption-decryption algorithm from scratch in c++ using
 (I learnt basic GMP functions on the go) library which is builtin support for Big-Integers, since RSA deals with very large primes ~2048 bits, it becomes crucial to have a c++ builtin support for such complex tasks. GMP has mpz_class which handles big integers in an object format. Functions like "import()","export()" ,"powm()" and 
 "invert()" are part of the gmp library.
 
-I have also attached a schematic map of how RSA works on a high level which was made on https://app.diagrams.net/ 
+I have also attached a schematic map of how RSA works on a high level which was made on https://drive.google.com/file/d/1ikWJIkE71rhwzfROrzBuckX6TsK7rub3/view?usp=sharing
 
 I found two very interesting and comprehensive videos on the topic, especially those explaining the mathematics behind RSA and the Miller-Rabin primality test, those are referred below.
 
@@ -38,6 +38,7 @@ pacman -S mingw-w64-ucrt-x86_64-gmp
 sudo apt install libgmp-dev      # Debian / Ubuntu
 sudo pacman -S gmp               # Arch
 sudo dnf install gmp-devel       # Fedora
+brew install gmp                 # macOS (Homebrew)
 ```
 
 ---
